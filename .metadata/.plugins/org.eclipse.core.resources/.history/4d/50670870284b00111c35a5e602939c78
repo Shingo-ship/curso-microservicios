@@ -1,0 +1,5 @@
+package com.usuario.microservice.service;
+
+public class UsuarioService {
+
+}

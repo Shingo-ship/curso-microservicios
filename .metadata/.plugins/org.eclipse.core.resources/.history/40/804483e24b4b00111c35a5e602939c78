@@ -1,0 +1,5 @@
+package com.car.microservice.service;
+
+public class CarService {
+
+}

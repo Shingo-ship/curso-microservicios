@@ -1,0 +1,16 @@
+package com.usuario.microservice.feignclient;
+
+import org.springframework.cloud.openfeign.FeignClient;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.usuario.microservice.modelos.Car;
+
+@FeignClient(name="car-microservice",path ="/car")//hhtp://localhost:8002
+//@RequestMapping("/car")
+public interface CarFeingClient {
+
+	@PostMapping()
+	public Car save(@RequestBody Car car);
+}

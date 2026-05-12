@@ -1,0 +1,41 @@
+package com.usuario.microservice.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import com.usuario.microservice.entity.Usuario;
+import com.usuario.microservice.modelos.Car;
+import com.usuario.microservice.repository.UsuarioRepository;
+
+@Service
+public class UsuarioService {
+	
+	@Autowired
+	private RestTemplate restTemplate;
+	
+	@Autowired
+	private UsuarioRepository repo;
+	
+	
+	public List<Car> getCars(int usuarioId){
+		List<Car> lstCars = 
+	}
+	
+	public List<Usuario> getAll(){
+		return repo.findAll();
+	}
+	
+	
+	public Usuario getUsuarioById(int id) {
+		return repo.findById(id).orElse(null);
+	}
+	
+	public Usuario save(Usuario usuario) {
+		Usuario newUsuario = repo.save(usuario);
+		return newUsuario;
+	}
+
+}

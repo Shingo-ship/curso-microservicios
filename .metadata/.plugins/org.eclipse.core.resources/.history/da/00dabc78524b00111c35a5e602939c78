@@ -1,0 +1,5 @@
+package com.usuario.microservice.modelos;
+
+public class Car {
+
+}

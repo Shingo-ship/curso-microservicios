@@ -1,0 +1,5 @@
+package com.moto.microservice.controller;
+
+public class MotoController {
+
+}
