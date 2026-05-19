@@ -1,8 +1,0 @@
-package com.usuario.microservice.feignclient;
-
-import org.springframework.cloud.openfeign.FeignClient;
-
-@FeignClient
-public interface CarFeingClient {
-
-}
